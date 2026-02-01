@@ -1,0 +1,16 @@
+[Unit]
+Description=Microservice API
+After=network.target
+
+[Service]
+Type=simple
+User=vboxuser
+EnvironmentFile=/etc/microapi/microapi.env
+WorkingDirectory=/home/vboxuser/microservice-api
+ExecStart=/usr/bin/node /home/vboxuser/microservice-api/server.js
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
+

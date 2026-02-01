@@ -1,0 +1,17 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# macOS system files
+.DS_Store
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
